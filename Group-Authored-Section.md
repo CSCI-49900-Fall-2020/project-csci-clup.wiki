@@ -13,11 +13,17 @@ Christos Kamaris - Backend ?
 
 ## Front - end 
 Find a template for website (Skeleton for website)
+
 Registration 
+
 Customer
+
 First Name, Last Name, full address, email, cell number
+
 Business: (put on footer?)
+
 Store name, Store address, Store hours, Store capacity, Store contact, Store owners name, Store owners email, Store owners phone number
+
 Sign in page - (Is also the homepage)
 Username
 Password
@@ -46,7 +52,7 @@ Store
 Time slot
 How many people are coming (Group or single reservations)
 Get ticket number on confirmation
-Back - end 
+## Back - end 
 Database - MySQL 
 Schema - Store
 Within the store we have people
