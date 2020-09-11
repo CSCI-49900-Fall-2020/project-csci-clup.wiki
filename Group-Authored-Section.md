@@ -58,16 +58,16 @@ Find a template for website (Skeleton for website)
 > 2. Schema - Store
 > 3. Within the store we have people
 > 4. Customers - From Registration form (and database)
-> > a. uniqueID INT DISTINCT AUTOINCREMENT 
-> > b. firstName varchar(64)
-> > c. middleName varchar(64)
-> > d. lastName varchar(64)
-> > e. address varchar
-> > f. zipCode varchar(5)
-> > > i. city varchar
-> > > ii. state varchar
-> > g. cell (varchar(12)/string)
-> > h. placeOnLine int //0 if they’re not online. 
+> > * uniqueID INT DISTINCT AUTOINCREMENT 
+> > * firstName varchar(64)
+> > * middleName varchar(64)
+> > * lastName varchar(64)
+> > * address varchar
+> > * zipCode varchar(5)
+> > > * city varchar
+> > > * state varchar
+> > * cell (varchar(12)/string)
+> > * placeOnLine int //0 if they’re not online. 
 
 > 5. Management
 
