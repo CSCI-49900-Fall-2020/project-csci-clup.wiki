@@ -71,6 +71,8 @@ Find a template for website (Skeleton for website)
 
 > 5. Management
 
-#Github projects URL 
+# Github projects URL 
+
+https://github.com/CSCI-49900-Fall-2020/project-csci-499-clup/wiki/Group-Authored-Section
 
  
