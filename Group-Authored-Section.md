@@ -1,4 +1,4 @@
-# ## ### Group Authoring
+# Group Authoring
 
 ## Group Members:
 Ethan Sam - Front - end 
