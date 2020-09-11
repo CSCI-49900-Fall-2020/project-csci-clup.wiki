@@ -1,9 +1,9 @@
 # Group members
-1. David Chen
-1. Kasey Harvey
-1. Christos Kamaris
-1. Ethan Sam
-1. Mengzhen Zhao
+* David Chen
+* Kasey Harvey
+* Christos Kamaris
+* Ethan Sam
+* Mengzhen Zhao
 
 # Introduction (brief synopsis)
 COVID has added safety restrictions for stores. We need to make sure that the store isn’t too crowded and that the lines don’t have too many people in it. The goal of this project is to develop an easy-to-use website that
