@@ -39,7 +39,7 @@ Attention will also be given to the store’s profits (ex: the more people in th
 * 	Closing and Opening of stores. Prevent clients from entering the queue when they are not expected to get in before the store closes.
 * 	Reservation closing time.
 
-## Test plan
+# Test plan
 
 To test this web application, the team will open the web app on different platforms and browsers (iphone, android, PC. firefox, chrome, IE). We will test different client sign-up methods and apply stress tests to each feature to test the extents to which the app may break. We will set up a mock store on a machine and have team members populate the queue with new users in the virtual line. We will have a given number of QR codes in an “active” state meaning that they are inside the store and a number of customers outside the store in an inactive state. An example of what this may be called is store_capacity_ which decrements by group size when a group of clients leave the store.
 
