@@ -20,7 +20,7 @@ Find a template for website (Skeleton for website)
 
           * First Name, Last Name, full address, email, cell number
 
- 1. Business: (put on footer?)
+ 1. Business:
 
           * Store name, Store address, Store hours, Store capacity, Store contact, Store owners name, Store owners email, Store owners phone number
 
