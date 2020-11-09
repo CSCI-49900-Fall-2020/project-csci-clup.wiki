@@ -18,11 +18,11 @@ Find a template for website (Skeleton for website)
 
  1. Customer
 
-            * First Name, Last Name, full address, email, cell number
+          * First Name, Last Name, full address, email, cell number
 
  1. Business: (put on footer?)
 
-            * Store name, Store address, Store hours, Store capacity, Store contact, Store owners name, Store owners email, Store owners phone number
+          * Store name, Store address, Store hours, Store capacity, Store contact, Store owners name, Store owners email, Store owners phone number
 
           * Sign in page - (Is also the homepage)
 
