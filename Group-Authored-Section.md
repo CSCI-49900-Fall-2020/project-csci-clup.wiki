@@ -18,11 +18,11 @@ Find a template for website (Skeleton for website)
 
  1. Customer
 
- > * First Name, Last Name, full address, email, cell number
+  * First Name, Last Name, full address, email, cell number
 
  1. Business: (put on footer?)
 
- > * Store name, Store address, Store hours, Store capacity, Store contact, Store owners name, Store owners email, Store owners phone number
+  * Store name, Store address, Store hours, Store capacity, Store contact, Store owners name, Store owners email, Store owners phone number
 
 * Sign in page - (Is also the homepage)
 
@@ -58,18 +58,18 @@ Find a template for website (Skeleton for website)
  2. Schema - Store
  3. Within the store we have people
  4. Customers - From Registration form (and database)
- > * uniqueID INT DISTINCT AUTOINCREMENT 
- > * firstName varchar(64)
- > * middleName varchar(64)
- > * lastName varchar(64)
- > * address varchar
- > * zipCode varchar(5)
- > > * city varchar
- > > * state varchar
- > * cell (varchar(12)/string)
- > * placeOnLine int //0 if they’re not online. 
+  * uniqueID INT DISTINCT AUTOINCREMENT 
+  * firstName varchar(64)
+  * middleName varchar(64)
+  * lastName varchar(64)
+  * address varchar
+  * zipCode varchar(5)
+  > * city varchar
+  > * state varchar
+  * cell (varchar(12)/string)
+  * placeOnLine int //0 if they’re not online. 
 
-> 5. Management
+ 5. Management
 
 # Github projects URL 
 
