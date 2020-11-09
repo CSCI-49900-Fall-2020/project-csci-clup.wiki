@@ -54,20 +54,20 @@ Find a template for website (Skeleton for website)
            3. How many people are coming (Group or single reservations)
            4. Get ticket number on confirmation
 ## Back - end 
-           1. Database - MySQL 
-           2. Schema - Store
-           3. Within the store we have people
-           4. Customers - From Registration form (and database)
-                      * uniqueID INT DISTINCT AUTOINCREMENT 
-                      * firstName varchar(64)
-                      * middleName varchar(64)
-                      * lastName varchar(64)
-                      * address varchar
-                      * zipCode varchar(5)
-                                 * city varchar
-                                 * state varchar
-                      * cell (varchar(12)/string)
-                      * placeOnLine int //0 if they’re not online. 
+   1. Database - MySQL 
+   2. Schema - Store
+   3. Within the store we have people
+   4. Customers - From Registration form (and database)
+             * uniqueID INT DISTINCT AUTOINCREMENT 
+             * firstName varchar(64)
+             * middleName varchar(64)
+             * lastName varchar(64)
+             * address varchar
+             * zipCode varchar(5)
+                      * city varchar
+                      * state varchar
+             * cell (varchar(12)/string)
+             * placeOnLine int //0 if they’re not online. 
 
  5. Management
 
