@@ -18,7 +18,7 @@ Find a template for website (Skeleton for website)
 
  1. Customer
 
-  * First Name, Last Name, full address, email, cell number
+            * First Name, Last Name, full address, email, cell number
 
  1. Business: (put on footer?)
 
