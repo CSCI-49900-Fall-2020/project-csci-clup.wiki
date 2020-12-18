@@ -56,6 +56,34 @@ This app is designed not just to protect people’s safety under current circums
 In addition, we might automated COVID Requirements, add reservation functionality and customer vicinity to store, and extend the features such as adding a list of available items of each store in the future.  
 
 ##  References
+> “Django Documentation” Django, docs.djangoproject.com/. 
+
+> “Python Django Web Framework - Full Course for Beginners.” YouTube, YouTube, 2 Jan. 2019, www.youtube.com/watch?v=F5mRW0jo-U4. 
+
+> “Django Bootstrap: An Essential Framework to Beat Your Competitors!” DataFlair, 17 June 2019, data-flair.training/blogs/django-bootstrap/. 
+
+> Fiona. “Django: Switch from sqlite3 to Mysql.” DEV Community, DEV Community, 4 Aug. 2020, dev.to/chanyayun/django-switch-from-sqlite3-to-mysql-2i6o. 
+
+>Drake, Victoria. “How to Write Efficient Views, Models, and Queries in Django.” FreeCodeCamp.org, FreeCodeCamp.org, 27 July 2020, www.freecodecamp.org/news/how-to-write-efficient-views-models-and-queries-in-django/. 
+
+>“MySQL Connector/Python Developer Guide :: 5.1 Connecting to MySQL Using Connector/Python.” MySQL, dev.mysql.com/doc/connector-python/en/connector-python-example-connecting.html. 
+
+>“Learn Web Development.” Learn Web Development | MDN, developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Home_page. 
+
+>Vitorfs. “How to Use Bootstrap 4 Forms With Django.” Simple Is Better Than Complex, Simple Is Better Than Complex, 13 Aug. 2018, simpleisbetterthancomplex.com/tutorial/2018/08/13/how-to-use-bootstrap-4-forms-with-django.html. 
+
+> Vitorfs. “How to Create User Sign Up View.” Simple Is Better Than Complex, Simple Is Better Than Complex, 18 Feb. 2017, simpleisbetterthancomplex.com/tutorial/2017/02/18/how-to-create-user-sign-up-view.html. 
+
+>“Django Create Table Dynamically In MySQL PhpMyAdmin Database.” YouTube, YouTube, 3 May 2020, www.youtube.com/watch?v=4DmiwDWs6hs. 
+
+>“Filter Form Table Search | Django (3.0) Crash Course Tutorials (Pt 12).” YouTube, YouTube, 13 Dec. 2019, www.youtube.com/watch?v=G-Rct7Na0UQ. 
+
+>“Qrcode.” PyPI, pypi.org/project/qrcode/. 
+
+>“Django Static Files Handling Made Simple - Even Your Kids Can Do It!” DataFlair, 3 June 2019, data-flair.training/blogs/django-static-files-handling/. 
+
+>“Understanding Django In 30 Minutes | Eduonix.” YouTube, YouTube, 6 July 2018, www.youtube.com/watch?v=IMG4r03G6g8. 
+
 >“Deploy a Django App to Python Anywhere.” YouTube, YouTube, 12 Jan. 2018,www.youtube.com/watch?v=Y4c4ickks2A. 
 
 >Ling, Xiao. “Building Django Barcode Scanning App.” Dynamsoft Developers, 30 Oct. 2019, www.dynamsoft.com/codepool/django-barcode-scanning-app.html. 
