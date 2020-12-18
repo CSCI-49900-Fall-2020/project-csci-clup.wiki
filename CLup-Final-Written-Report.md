@@ -13,8 +13,7 @@ The contributions of this project are that it creates a simple and efficient met
 
 ##  Main Content:
   * Recap problem, this time with details. (0.5 pages)
-  *  The idea (1 page)
-
+  *  The idea 
 CustomerLineup is a novel project in the sense that it is the first web-based application that attempts to minimize the length of time that a customer waits in line for a store. It also allows for the modulation of customers in line, meaning that when a user signs up for a store, it enables the user to be able to line up virtually for a store, given that the store has also registered to be a business. The web application does this by scheduling registered customers on a query. When this query fills and reaches the given ceiling value, a notice is given to the respective business saying that the queue is full. For customers, it will say that the line is full and will have to wait. Optimally, there should be a steady stream of people entering the queue and an equally steady amount of people leaving the queue.
 
 For unique situations like bursts of people who wish to enter the queue, group size and line size limit buffers probabilistic traffic like this. The point of this queue is to buffer the number of people that can be in a store at any given time and to prevent over-crowdedness. For instance, restaurants and other businesses understand what times of the day there is most likely to be a burst or a large sum of people coming to the store. To hedge for this, businesses can reduce group size limits based on the rate of people arriving at the store per hour. A reminder on the web application reminds you to wear a mask, to stay at least six feet from others, and when to enter the store once space becomes available. These messages are sent to clients who have successfully entered the queue and
