@@ -2,8 +2,12 @@
 ### Abstract (4 sentences) : 
 **CustomerLineup** is a web application that modulates the influx of customers for registered stores. Our service offers a safe and efficient method to monitor customers in store and those on line with an innovative ticketing system. We understand that **COVID-19** has made shopping stressful and uncertain. We strive to return in-store shopping to its former glory by creating an easy and intuitive step-based system of lining up, shopping, and exiting a given store reflected in an easy-to-use customer queue.              
 ###  Introduction(0.5 pages):
-   *   State the problem. Use an example.
-   *   State your contributions (the rest of the paper explains how you achieved these)
+Currently, during the COVID-19 Pandemic, stores and facilities have the inherent issue of having a long query of customers line up, sometimes in inclement weather. We are living in a time where the simple act of going outside is a risk that can negatively impact our health and the health of those around us. This, overall, has put a strain on communities. Stores now are enforcing strict guidelines like six-feet distance restrictions, and contactless payment options. Therefore, customers need to be able to enter a store with minimal wait times and to exit promptly after shopping.
+
+Suppose you want to go in store to buy groceries, perhaps to pick up bread, milk, and toiletries and other goods. Everyone else wishes to do the same and to minimize human interaction to avoid spreading the virus, however you can’t leave your son at home alone. With CustomerLineup, you can line up virtually for a store of your choice.
+
+The contributions of this project are that it creates a simple and efficient method to line up for a store virtually while you can do other things. This web application was developed with the COVID-19 pandemic in mind and allows businesses to modulate customer influx by setting store hours, group limits, and limits for those who can be in line at a given time. The core of the CustomerLineup project is the innovative ticketing system which leverages a generated QR code for customers to enter and exit the queue efficiently in order to minimize interaction and to streamline the process of shopping.
+
 ###  Main content section:
   * Recap problem, this time with details. (0.5 pages)
   *  The idea (1 page)
