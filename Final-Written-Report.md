@@ -1,19 +1,22 @@
-## Final Written Report
-# Abstract: 
+# Final Written Report
+Ethan Sam, Kasey Harvey, David Chen, Mengzhen Zhao Christos Kamaris
+
+
+## Abstract: 
 **CustomerLineup** is a web application that modulates the influx of customers for registered stores. Our service offers a safe and efficient method to monitor customers in store and those on line with an innovative ticketing system. We understand that **COVID-19** has made shopping stressful and uncertain. We strive to return in-store shopping to its former glory by creating an easy and intuitive step-based system of lining up, shopping, and exiting a given store reflected in an easy-to-use customer queue.              
-#  Introduction:
+##  Introduction:
 Currently, during the COVID-19 Pandemic, stores and facilities have the inherent issue of having a long query of customers line up, sometimes in inclement weather. We are living in a time where the simple act of going outside is a risk that can negatively impact our health and the health of those around us. This, overall, has put a strain on communities. Stores now are enforcing strict guidelines like six-feet distance restrictions, and contactless payment options. Therefore, customers need to be able to enter a store with minimal wait times and to exit promptly after shopping.
 
 Suppose you want to go in store to buy groceries, perhaps to pick up bread, milk, and toiletries and other goods. Everyone else wishes to do the same in order to minimize human interaction to avoid spreading the virus, however you can’t leave your son at home alone. With CustomerLineup, you can line up virtually for a store of your choice, and leave without having to wait in a long line.
 
 The contributions of this project are that it creates a simple and efficient method to line up for a store virtually while you can do other things. This web application was developed with the COVID-19 pandemic in mind and allows businesses to modulate customer influx by setting store hours, group limits, and limits for those who can be in line at a given time. The core of the CustomerLineup project is the innovative ticketing system which leverages a generated QR code for customers to enter and exit the queue efficiently in order to minimize interaction and to streamline the process of shopping.
 
-#  Main Content:
+##  Main Content:
   * Recap problem, this time with details. (0.5 pages)
   *  The idea (1 page)
         -   What is novel about your work?
 
-# Technical Details   
+## Technical Details   
     
 #### Ethan
 AJAX was used to create a data flow for the Business Control 	Panel and Customer Queue view. We needed to first understand the stateless nature of http requests, meaning that there isn’t memory held in an HTTP request, and instead that HTTP has Cookies which allow the server to track and read the user’s state. This also keeps track of user connections. AJAX stands for Asynchronous JavaScript and XML. By design, it exchanges small amounts of data with the server under-the-hood, therefore we used a JavaScript function to simultaneously make a GET request to the database to retrieve the number of customers current In store and update the current value of in-store customers on a portion of the view, asynchronously. To do this, a callback function was triggered to increment or decrement the database’s instore value, while also sending back an HTTP Response to reflect that newly updated value on the front-end.
@@ -47,12 +50,12 @@ Additional functions that are vital to our project are “please_login_view “,
 #### Mengzhen
 Although different types of user have limited accessibility to pages. Business users have the same access of the pages as customer users, meaning business can become a customer and lineup for other stores. Both customer and business users can edit their profiles by clicking on their username on the navigation bar. On the profile page, customer users can change their username, contact information including password of the account. Business users can change their store address, store name, contact information, business operation hours and edit their store capacity and customer group limit for entering their store. By having all the information listed on a page from those business users, customer users can easily contact a store and get direction to that store address instead of googling it. The store address and the store phone number are listed as hyperlink. For example, if a customer wants to contact “7/11”, that customer can just click on the phone number provided, and it will show in a window ask permission to deal that number using keypad of your phone. And when clicked on the address of a store, it will direct to a google map link of that address with pictures of street views and directions. 
 
-#  Conclusions and further work 
+##  Conclusions and further work 
 This app is designed not just to protect people’s safety under current circumstance(COVID-19), but also to help business users to better manage their business and provide customers with various choices of which store to go to depend on their needs and locations. 
 
 In addition, we might automated COVID Requirements, add reservation functionality and customer vicinity to store, and extend the features such as adding a list of available items of each store in the future.  
 
-###  References
+##  References
 >“Deploy a Django App to Python Anywhere.” YouTube, YouTube, 12 Jan. 2018,www.youtube.com/watch?v=Y4c4ickks2A. 
 
 >Ling, Xiao. “Building Django Barcode Scanning App.” Dynamsoft Developers, 30 Oct. 2019, www.dynamsoft.com/codepool/django-barcode-scanning-app.html. 
