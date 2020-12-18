@@ -1,3 +1,4 @@
+
 # Final Written Report
 Ethan Sam, Kasey Harvey, David Chen, Mengzhen Zhao Christos Kamaris
 
@@ -13,7 +14,8 @@ The contributions of this project are that it creates a simple and efficient met
 
 ##  Main Content:
   * Recap problem, this time with details. (0.5 pages)
-The idea 
+## The idea 
+
 CustomerLineup is a novel project in the sense that it is the first web-based application that attempts to minimize the length of time that a customer waits in line for a store. It also allows for the modulation of customers in line, meaning that when a user signs up for a store, it enables the user to be able to line up virtually for a store, given that the store has also registered to be a business. The web application does this by scheduling registered customers on a query. When this query fills and reaches the given ceiling value, a notice is given to the respective business saying that the queue is full. For customers, it will say that the line is full and will have to wait. Optimally, there should be a steady stream of people entering the queue and an equally steady amount of people leaving the queue.
 
 For unique situations like bursts of people who wish to enter the queue, group size and line size limit buffers probabilistic traffic like this. The point of this queue is to buffer the number of people that can be in a store at any given time and to prevent over-crowdedness. For instance, restaurants and other businesses understand what times of the day there is most likely to be a burst or a large sum of people coming to the store. To hedge for this, businesses can reduce group size limits based on the rate of people arriving at the store per hour. A reminder on the web application reminds you to wear a mask, to stay at least six feet from others, and when to enter the store once space becomes available. These messages are sent to clients who have successfully entered the queue and
@@ -39,11 +41,11 @@ The way our algorithm works is that first, a business needs to sign up for our w
 
 After the user signs up for an account, they are automatically authenticated and logged in. Once logged in, the user will be redirected to another page. If they are a customer, they will be redirected to "Enter The Line" page where they can find a list of business and be able to go on line for that business. 
 	
-###### Business Users: 
+##### Business Users: 
 If the user is a business, they are redirected to the "control panel page" where they can see how many people are signed up for their business. If they click on "scheduled" or the number that appears scheduled, they can see a list of users that signed up for their store.
 
 "Scheduled" shows the customers that signed up for their store using our web app. "In-Line" means the user has already been notified that their turn is coming up, they've clicked the "I'm near the vicinity" button and they're outside the store in line waiting to scan their QR code. "In-Store" shows a list of people that have already scanned their QR code and are currently shopping in the store. When the customer is ready to leave, the same person who scanned their QR code to let them into the store scans them out. 
-###### Customers on Line:
+##### Customers on Line:
 When the user leaves the line, it will remove the user from the customer queue. Our algorithm has a variable named total_people_to_email_line which is the number of groups to notify when their turn is about to come up. For example, if total_people_to_email_line = 2, then it will email the first two people on line that their turn is coming up. It will not email people who are ahead of the person that left the line. For example, if the position numbers are 1,2,3. If the user with position number 2 leaves the line, only the person in position 3 will be emailed, because the person in position 1 has been notified already. 
 
 #### Kasey Harvey
