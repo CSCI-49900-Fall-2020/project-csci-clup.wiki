@@ -1,7 +1,7 @@
 ## Final Written Report
 ### Abstract (4 sentences) : 
 **CustomerLineup** is a web application that modulates the influx of customers for registered stores. Our service offers a safe and efficient method to monitor customers in store and those on line with an innovative ticketing system. We understand that **COVID-19** has made shopping stressful and uncertain. We strive to return in-store shopping to its former glory by creating an easy and intuitive step-based system of lining up, shopping, and exiting a given store reflected in an easy-to-use customer queue.              
-###  Introduction:
+###  Introduction(0.5 pages):
    *   State the problem. Use an example.
    *   State your contributions (the rest of the paper explains how you achieved these)
 ###  Main content section:
