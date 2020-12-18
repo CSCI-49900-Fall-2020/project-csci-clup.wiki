@@ -30,11 +30,11 @@ The way our algorithm works is that first a business needs to sign up for our we
 
 After the user signs up for an account, they are automatically authenticated and logged in. Once logged in, the user will be redirected to another page. If they are a customer, they will be redirected to "Enter The Line" page where they can find a list of business and be able to go on line for that business. 
 	
-###### Business Users 
+###### Business Users: 
 If the user is a business, they are redirected to the "control panel page" where they can see how many people are signed up for their business. If they click on "scheduled" or the number that appears scheduled, they can see a list of users that signed up for their store.
 
 "Scheduled" shows the customers that signed up for their store using our webapp. "In Line" means the user has already been notified that their turn is coming up, they've clicked "I'm near the vicinity" button and they're outside the store in line waiting  to scan their QR code. "In Store" shows a list of people that have already scanned their QR code and are currently shopping in the store. When the customer is ready to leave, the same person who scanned their QR code to let them into the store scans them out. 
-###### Customers on Line
+###### Customers on Line:
 When the user leaves the line, it will remove the user from customer queue. Our algorithm has a variable named total_people_to_email_line which is the number of groups to notify when they're turn is about to come up. For example if total_people_to_email_line = 2, then it will email the first two people on line that their turn is coming up. It will not email people who are ahead of the person that left the line. For an example, if the position numbers are 1,2,3. If the user with position number 2 leaves the line, only the person in position 3 will be emailed, because the person in position 1 has been notified already. 
 
 #### Kasey Harvey
