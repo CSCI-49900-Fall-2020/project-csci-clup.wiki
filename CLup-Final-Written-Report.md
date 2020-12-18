@@ -90,4 +90,6 @@ In addition, we might automated COVID Requirements, add reservation functionalit
 
 >Sanket. “Django Async: What's New and What's next?” DeepSource, DeepSource, 14 Aug. 2020, deepsource.io/blog/django-async-support/. 
 
->schafer5. “Python Django Tutorial: Deploying Your Application (Option #2) - Deploy Using Heroku.” YouTube, YouTube, 19 Feb. 2019, www.youtube.com/watch?v=6DI_7Zja8Zc. 
+>schafer5. “Python Django Tutorial: Deploying Your Application (Option #2) - Deploy Using Heroku.” YouTube, YouTube, 19 Feb. 2019, www.youtube.com/watch?v=6DI_7Zja8Zc.
+
+>“Where Developers Learn, Share, &amp; Build Careers.” Stack Overflow, stackoverflow.com/.  
