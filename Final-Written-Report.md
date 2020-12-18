@@ -5,7 +5,6 @@
    *   State the problem. Use an example.
    *   State your contributions (the rest of the paper explains how you achieved these)
 ###  Main content section:
-  *   Recap problem, this time with details. (0.5 pages)
   *  The idea (1 page)
         -   What is novel about your work?
         
